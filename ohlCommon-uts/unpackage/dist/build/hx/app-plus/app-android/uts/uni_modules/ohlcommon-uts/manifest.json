@@ -1,0 +1,38 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.66"
+  },
+  "files": {
+    "utssdk/app-android/index.uts": {
+      "md5": "4799db2eceb70f7574fa1cb0c7935fca"
+    },
+    "utssdk/interface.uts": {
+      "md5": "5aef25e27b0e55b61faf5659d2326591"
+    },
+    "package.json": {
+      "md5": "759a72395280e75e67fa375fc633b828"
+    },
+    "utssdk/app-android/AndroidManifest.xml": {
+      "md5": "eaabba7000b4e775df4ea50f9cfeefeb"
+    },
+    "utssdk/app-android/libs/FlyCorePOS-2025.0825.1957.aar": {
+      "md5": "66f277f3b3296c233c0053f8af29f7d2"
+    },
+    "utssdk/app-android/libs/FlyIDSPOS-2025.0825.1957.aar": {
+      "md5": "25fe54bf64a9250d72096c627d16e942"
+    },
+    "utssdk/app-android/libs/MobCorePOS-2025.0825.1957.aar": {
+      "md5": "97b175822d91abdee04e69464244118b"
+    },
+    "utssdk/app-android/libs/MobGUIPOS-2025.0825.1957.jar": {
+      "md5": "8af01897c7c10fd6c2d66a1ffa9c2176"
+    },
+    "utssdk/app-android/libs/MobIDSPOS-2025.0825.1957.aar": {
+      "md5": "7efbc561522b198826fee7348265856d"
+    },
+    "utssdk/app-android/libs/MobSupportPOS-2025.0825.1957.jar": {
+      "md5": "20f138740a1fe16f0ee02669526e9b53"
+    }
+  }
+}

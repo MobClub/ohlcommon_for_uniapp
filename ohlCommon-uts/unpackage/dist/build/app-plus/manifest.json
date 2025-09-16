@@ -4,7 +4,7 @@
     "iPhone",
     "iPad"
   ],
-  "id": "__UNI__2D6B710",
+  "id": "__UNI__920092A",
   "name": "ohlCommon-uts",
   "version": {
     "name": "1.0.0",
@@ -84,7 +84,7 @@
     "uni-app": {
       "control": "uni-v3",
       "vueVersion": "3",
-      "compilerVersion": "4.76",
+      "compilerVersion": "4.66",
       "nvueCompiler": "uni-app",
       "renderer": "auto",
       "nvue": {
